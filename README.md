@@ -40,11 +40,6 @@ totle-topic-search/
 └── video/
     └── videolink
 
-
-## 🎥 Video Explanation
-Video Link: https://drive.google.com/your-video-link-here
-
-
 ---
 
 ## 🚀 How to Run the Project
