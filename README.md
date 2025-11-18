@@ -70,5 +70,3 @@ http://localhost:5173/
 
 GitHub link: https://github.com/Deekshithakv/topic-search.git
 
-## 🎥 Video Explanation
-Video Link: https://drive.google.com/file/d/1HfhpPJqqGYfVOfWAN2EHqpZw8acFxC_4/view?usp=drive_link
